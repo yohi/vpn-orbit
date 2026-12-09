@@ -1,0 +1,10 @@
+{
+  // Separate service and KV namespace. This template cannot deploy as-is.
+  "name": "vpn-orbit-pool",
+  "main": "src/verified-pool.mjs",
+  "compatibility_date": "2026-12-09",
+  "workers_dev": true,
+  "kv_namespaces": [{"binding": "VERIFIED_POOL_KV", "id": "REPLACE_WITH_NEW_KV_NAMESPACE_ID"}],
+  "vars": {"ALLOW_PUBLIC_CLIENT_KEYS": "false"},
+  "secrets": {"required": ["PROFILE_ACCESS_TOKEN"]}
+}
